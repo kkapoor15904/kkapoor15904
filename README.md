@@ -11,7 +11,7 @@ Aerospace-focused engineer with experience in numerical simulation, orbital mech
 - **[rxn_wheels](https://github.com/kkapoor15904/rxn_wheels)** — Spacecraft orbital mechanics + rigid-body attitude dynamics + reaction-wheel PID control simulation and visualization (ECI/NED frames, SO(3) integration, VisPy viewer).
 - **[isolated-rxn-wheels](https://github.com/kkapoor15904/isolated-rxn-wheels)** — Focused reaction-wheel / attitude control experiments.
 - **[neural-networks](https://github.com/kkapoor15904/neural-networks)** — Jupyter notebooks exploring neural networks (relevant for data-driven aerospace modeling).
-- **[profile-site](https://github.com/kkapoor15904/profile-site)** — Personal portfolio site (Next.js / TypeScript). Live: [profile-site-bice-psi.vercel.app](https://profile-site-bice-psi.vercel.app)
+- **[profile-site](https://github.com/kkapoor15904/profile-site)** — Personal portfolio site (Next.js / TypeScript). Live: [kkapoor.info](https://kkapoor.info)
 
 ## Technical Skills
 
