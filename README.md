@@ -38,5 +38,3 @@ Aerospace-focused engineer with experience in numerical simulation, orbital mech
 - Location: Munich area (open to Werkstudent / internship roles in aerospace, structures, propulsion, simulation)
 
 ---
-
-*Actively seeking Werkstudent positions in aerospace / mechanical engineering (propulsion, design, simulation, structures) in the Munich region.*
